@@ -370,3 +370,8 @@ qq-notes-exporter/
 ## License
 
 [MIT](LICENSE) © 2026 qingyuanLee
+
+---
+
+> 这套流程的来龙去脉（为什么用清单驱动、`&not` 那个坑、隐私边界怎么划）写在博客里：
+> [十年 815 条记事：把 QQ 邮箱记事本整个搬进 Markdown](https://qingyuanlee.github.io/2026/10/30/qq-notes-to-markdown/)
