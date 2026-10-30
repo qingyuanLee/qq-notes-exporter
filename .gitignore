@@ -1,0 +1,19 @@
+# 凭证：绝不入库
+_cookie.txt
+*.cookie
+.env
+
+# 导出的个人数据：默认不入库（要备份就放私有库，并先跑 sanitize.py）
+qq_notes_raw.json
+qq_notes_local.json
+qq_notes_public.json
+qq_notes_images/
+qq_notes_md/
+qq_notes_md_public/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.mypy_cache/

@@ -1,0 +1,4 @@
+requests>=2.28
+# 可选：iPhone 的 .heic 图片转 jpg
+# pillow>=10.0
+# pillow-heif>=0.16
