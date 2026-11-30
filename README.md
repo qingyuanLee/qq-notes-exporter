@@ -389,7 +389,4 @@ qq-notes-exporter/
 
 ## 📖 更多智慧结晶
 
-这些项目背后的设计思路、踩坑记录和完整复盘，我都写在 GitHub 博客 **[大猫赛博历险记](https://qingyuanlee.github.io/)** 里了。
-如果这里的内容对你有启发，欢迎去博客继续逛，那里有更系统的沉淀，一起学习进步。
-
-👉 https://qingyuanlee.github.io/
+设计思路与踩坑复盘都写在博客 **[大猫赛博历险记](https://qingyuanlee.github.io/)**，欢迎来逛。
